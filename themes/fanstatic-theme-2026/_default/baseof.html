@@ -2,8 +2,9 @@
 <html lang="en" data-bs-theme="dark">
 
 <head>
-    {% render 'partials/baseof-head.html' %}
-    {% render 'partials/baseof-head-twitter.html' %}
+    {%- assign pageDescription = page.Description | default: page.Summary | strip_html | strip | default: site.Description | truncate: 160 -%}
+    {% render 'partials/baseof-head.html', pageDescription: pageDescription %}
+    {% render 'partials/baseof-head-twitter.html', pageDescription: pageDescription %}
 </head>
 
 <body>
@@ -32,6 +33,9 @@
 
     <!-- Footer -->
     {% render 'partials/baseof-footer.html' %}
+    {% if page.Content contains 'class="mermaid"' %}
+    <script defer src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js" integrity="N3QqR/7q+xm3BGX+CBbNI8AUmRRqcsDzToy+0z1NLDI0QmTKW8zvwLvqulJgk3dP" crossorigin="anonymous"></script>
+    {% endif %}
 </body>
 
 </html>

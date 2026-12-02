@@ -1,5 +1,6 @@
 ---
-Title: Homepage
+Title: Fanstatic
+Description: Fanstatic is a fast, open-source static site generator for .NET developers. Build websites from Markdown with Liquid templates and live reload.
 ---
 
 ![Fanstatic logo](/Fanstatic-logo.svg){: .img-fluid} {: .text-center}

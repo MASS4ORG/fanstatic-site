@@ -9,7 +9,7 @@ Fanstatic ships as a self-contained binary — no .NET runtime, no package manag
 
 Get the latest release from GitLab:
 
-**[https://github.com/MASS4ORG/fanstatic/-/releases](https://github.com/MASS4ORG/fanstatic/-/releases)**
+**[https://github.com/MASS4ORG/fanstatic/releases](https://github.com/MASS4ORG/fanstatic/releases)**
 
 Choose the binary for your platform:
 

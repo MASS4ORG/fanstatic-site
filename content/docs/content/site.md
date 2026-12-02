@@ -19,6 +19,10 @@ GoogleAnalytics: G-XXXXXXXXXX
 
 Paginate: 10
 PaginatePath: page
+SummaryLength: 70
+TableOfContents:
+  StartLevel: 2
+  EndLevel: 3
 
 Params:
   Logo: /images/logo.png
@@ -80,6 +84,20 @@ Number of items per page when using pagination. Default: `10`.
 ### PaginatePath
 
 The URL segment used for paginated pages. Default: `page`. With the default, page 2 of `/blog/` becomes `/blog/page/2/`.
+
+### SummaryLength
+
+Number of words used when `page.Summary` is generated from plain text. Default: `70`. A front matter `Summary` or a `<!--more-->` marker on the page takes precedence.
+
+### TableOfContents
+
+Heading levels included in the generated `page.TableOfContents`. The default range is 2 through 3:
+
+```yaml
+TableOfContents:
+  StartLevel: 2
+  EndLevel: 3
+```
 
 ### Params
 

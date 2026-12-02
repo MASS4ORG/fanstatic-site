@@ -37,6 +37,14 @@ Page content here...
 
 The page's display title. Used in templates as `{{ page.Title }}`, in browser tab titles, and in list pages.
 
+### Summary
+
+A short summary for list pages. When omitted, Fanstatic uses the content before `<!--more-->` or the first `SummaryLength` words of the plain text. The marker itself is removed from rendered content.
+
+```yaml
+Summary: "A concise description of this page."
+```
+
 ### Date
 
 The content date. Typically used as the publish date for blog posts. Pages with a future `Date` are excluded from builds unless you pass `--future`.

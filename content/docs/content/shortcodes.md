@@ -145,6 +145,8 @@ The block form is used when the shortcode uses `inner`. Unlike `{% render 'short
 | `x` | `user`, `id`; fetched once through oEmbed and cached |
 | `youtube` | `id`, `start`, `end`, `autoplay`, `mute`, `loop`, `controls`, `allowFullScreen`, `class`, `title`, `loading` |
 
+`ref` and `relref` resolve paths from the closest scope to the widest: relative to the calling page first, then from the content root, then with a leading content directory (`/content/posts/my-post.md`) removed. A leading `/` starts at the content root, and an anchor without a path links to the calling page. Paths can point to a page resource, such as a bundle image, and resolve to its final published URL. For each path, the calling page's language and output format are tried first, followed by the default language and looser format matches.
+
 `highlight` only writes markup: a fenced code block with `language-*`, `line-numbers` and `data-line` attributes for a client-side highlighter such as Prism or highlight.js. `qr` embeds the PNG in the page, `youtube` uses `youtube-nocookie.com`, and `vimeo` sets `dnt=1`. When `x` cannot reach the network, it renders a link to the post and logs a warning.
 
 ## Errors

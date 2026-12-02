@@ -1,9 +1,12 @@
 <article class="bg-dark p-3">
+    {% if page.Section == 'docs' %}
+    {% render 'partials/breadcrumbs.html' %}
+    {% endif %}
     <h1 class="fw-bolder text-capitalize">
     {{- page.Title }}
     </h1>
     {% if page.Section == "blog" %}
-    <small class="text-body-secondary">{{ page.Date | date: "%Y-%m-%d" }}</small>
+    <small class="text-body-secondary">{{ page.Date | date: "%Y-%m-%d" }} · {{ page.ReadingTime }} min read</small>
     {% endif %}
 
     <ul class="nav">
@@ -12,12 +15,23 @@
         {% endfor %}
     </ul>
 
+    {% if page.Section == 'docs' %}
+    {% if page.Fragments.Headings.size > 0 %}
+    <div class="doc-toc" style="margin-bottom: 2em">{{ page.TableOfContents }}</div>
+    {% endif %}
+    {% endif %}
+
     {{ page.ContentPreRendered }}
 
+    {% if page.Section == 'blog' %}
+    <nav class="d-flex justify-content-between mt-4">
+        {% if page.Prev %}<a href="{{ page.Prev.RelPermalink }}">← {{ page.Prev.Title }}</a>{% endif %}
+        {% if page.Next %}<a href="{{ page.Next.RelPermalink }}">{{ page.Next.Title }} →</a>{% endif %}
+    </nav>
+    {% endif %}
 </article>
 
 {% if page.Params.hasCode %}
-    <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js" integrity="N3QqR/7q+xm3BGX+CBbNI8AUmRRqcsDzToy+0z1NLDI0QmTKW8zvwLvqulJgk3dP" crossorigin="anonymous"></script>
     <script async src="/prism.js"></script>
     <link rel="stylesheet" href="/prism.css">
 {% endif %}

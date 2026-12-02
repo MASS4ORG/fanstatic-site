@@ -14,7 +14,7 @@ Name                      | Fanstatic Implemented? | Since
 --------------------------|--------------------|-------
 .Aliases                  | [🍏](docs/theming/template-variables/page-variables/#aliases) | [1.1.0](/v1.1.0)
 .AlternativeOutputFormats | [🍏](/docs/content/localization#translation-aware-page-variables) | [6.7.0](/v6.7.0)
-.Ancestors                |
+.Ancestors                | [🍏](/docs/theme/variables/page#computed-variables) | Unreleased
 .BundleType               |
 .Content                  | [🍏](docs/theming/template-variables/page-variables/#content) | [1.0.0](/v1.0.0)
 .ContentPreRendered       | [🥤](docs/theming/template-variables/page-variables/#contentprerendered) | [1.0.0](/v1.0.0)
@@ -24,7 +24,8 @@ Name                      | Fanstatic Implemented? | Since
 .Draft                    |
 .ExpiryDate               | [🍏](docs/theming/template-variables/page-variables/#expirydate) | [1.1.0](/v1.1.0)
 .File                     |
-.Fragments                |
+.FirstSection             | [🍏](/docs/theme/variables/page#computed-variables) | Unreleased
+.Fragments                | [🍏](/docs/theme/variables/page#content-variables) | Unreleased
 .FuzzyWordCount           |
 .IsHome                   | [🍏](docs/theming/template-variables/page-variables/#ishome) | [1.3.0](/v1.3.0)
 .IsNode                   |
@@ -36,8 +37,8 @@ Name                      | Fanstatic Implemented? | Since
 .Language                 |
 .Lastmod                  | [🍏](docs/theming/template-variables/page-variables/#lastmod) | [1.1.0](/v1.1.0)
 .LinkTitle                |
-.Next                     |
-.NextInSection            |
+.Next                     | [🍏](/docs/theme/variables/page#computed-variables) | Unreleased
+.NextInSection            | [🍏](/docs/theme/variables/page#computed-variables) | Unreleased
 .OutputFormats            | [🍏](docs/theming/template-variables/page-variables/#outputformats) | [5.0.0](/v5.0.0)
 .Pages                    | [🍏](docs/theming/template-variables/page-variables/#pages) | [1.0.0](/v1.0.0)
 .Params                   | [🍏](docs/theming/template-variables/page-variables/#params) | [1.1.0](/v1.1.0)
@@ -45,23 +46,24 @@ Name                      | Fanstatic Implemented? | Since
 .Permalink                | [🍏](docs/theming/template-variables/page-variables/#permalink) | [1.0.0](/v1.0.0)
 .Plain                    | [🍏](docs/theming/template-variables/page-variables/#plain) | [2.0.0](/v2.0.0)
 .PlainWords               |
-.Prev                     |
-.PrevInSection            |
+.Prev                     | [🍏](/docs/theme/variables/page#computed-variables) | Unreleased
+.PrevInSection            | [🍏](/docs/theme/variables/page#computed-variables) | Unreleased
 .PublishDate              | [🍏](docs/theming/template-variables/page-variables/#publishdate) | [1.1.0](/v1.1.0)
 .RawContent               | [🍏](docs/theming/template-variables/page-variables/#rawcontent) | [1.0.0](/v1.0.0)
-.ReadingTime              |
+.ReadingTime              | [🍏](/docs/theme/variables/page#computed-variables) | Unreleased
 .Ref                      |
 .RelPermalink             | [🍏](docs/theming/template-variables/page-variables/#relpermalink) | [6.0.0](/v6.0.0)
 .RelRef                   |
+.Sections                 | [🍏](/docs/theme/variables/page#computed-variables) | Unreleased
 .Site                     | [🍏](docs/theming/template-variables/page-variables/#site) | [1.0.0](/v1.0.0)
 .Sites                    |
 .Sites.First              |
-.Summary                  |
-.TableOfContents          |
+.Summary                  | [🍏](/docs/theme/variables/page#front-matter-variables) | Unreleased
+.TableOfContents          | [🍏](/docs/theme/variables/page#content-variables) | Unreleased
 .Title                    | [🍏](docs/theming/template-variables/page-variables/#title) | [1.0.0](/v1.0.0)
 .TranslationKey           |
 .Translations             | [🍏](/docs/content/localization#translation-aware-page-variables) | [6.7.0](/v6.7.0)
-.Truncated                |
+.Truncated                | [🍏](/docs/theme/variables/page#content-variables) | Unreleased
 .Type                     | [🍏](docs/theming/template-variables/page-variables/#type) | [1.0.0](/v1.0.0)
 .Weight                   | [🍏](docs/theming/template-variables/page-variables/#weight) | [1.3.0](/v1.3.0)
 .WordCount                | [🍏](docs/theming/template-variables/page-variables/#wordcount) | [2.0.0](/v2.0.0)
@@ -102,7 +104,7 @@ Name                      | Fanstatic Implemented? | Since
 .Pages                    | [🍏](docs/theming/template-variables/site-variables/#pages) | [1.0.0](/v1.0.0)
 .Params                   | [🍏](docs/theming/template-variables/site-variables/#params) | [1.1.0](/v1.1.0)
 .RegularPages             | [🍏](docs/theming/template-variables/site-variables/#regularpages) | [1.0.0](/v1.0.0)
-.Sections                 |
+.Sections                 | [🍏](/docs/theme/variables/site#content-collections) | Unreleased
 .Taxonomies               |
 .Title                    | [🍏](docs/theming/template-variables/site-variables/#title) | [1.0.0](/v1.0.0)
 

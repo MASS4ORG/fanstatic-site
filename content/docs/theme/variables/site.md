@@ -19,6 +19,8 @@ These come from `fanstatic.yaml`:
 | `site.GoogleAnalytics` | Google Analytics measurement ID |
 | `site.Paginate` | Default items per page for pagination |
 | `site.PaginatePath` | URL segment for paginated pages (default: `page`) |
+| `site.SummaryLength` | Number of words in generated summaries (default: 70) |
+| `site.TableOfContents` | Heading levels included in tables of contents (`StartLevel` 2, `EndLevel` 3 by default) |
 | `site.Params` | All custom `Params` from `fanstatic.yaml` |
 
 ### Accessing custom Params
@@ -37,6 +39,7 @@ These come from `fanstatic.yaml`:
 | Variable | Description |
 |---|---|
 | `site.Pages` | All pages including section, taxonomy, and home pages (filtered by current language) |
+| `site.Sections` | Top-level section pages in the current language and output format |
 | `site.RegularPages` | Regular content pages only (filtered by current language) |
 | `site.RegularPagesByDate` | Regular pages sorted by date, ascending |
 | `site.RegularPagesByLastMod` | Regular pages sorted by last modification, ascending |

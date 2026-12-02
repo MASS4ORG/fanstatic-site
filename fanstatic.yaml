@@ -1,11 +1,9 @@
 Title: "Fanstatic"
-# BaseURL: https://fanstatic.mass4.org
-Description: Tastiest C# Static Site Generator of the World
+BaseURL: https://fanstatic.mass4.org/
+Description: Fanstatic is a fast, open-source static site generator for .NET developers. Build websites from Markdown with Liquid templates and live reload.
 Copyright: "<a href='https://brunomassa.com'>Bruno Massa</a>"
 
 Theme: fanstatic-theme-2026
-GoogleAnalytics: G-KBX82VHBW6
-
 Params:
   Logo: /favicon-32x32.png
   # Footer: Infuse the Web with Flavor

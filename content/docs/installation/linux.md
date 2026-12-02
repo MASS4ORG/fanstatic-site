@@ -6,12 +6,9 @@ Params:
 
 ## Download
 
-```sh
-# Download the latest release
-curl -LO https://github.com/MASS4ORG/fanstatic/-/releases/permalink/latest/downloads/fanstatic-linux-x64
+Download the Linux archive for your runtime identifier from the [latest release](https://github.com/MASS4ORG/fanstatic/releases), then extract the `fanstatic` executable. Make it executable before installation:
 
-# Rename and make it executable
-mv fanstatic-linux-x64 fanstatic
+```sh
 chmod +x fanstatic
 ```
 

@@ -14,6 +14,7 @@ These come directly from the page's YAML front matter.
 |---|---|---|
 | `page.Title` | string | Page title |
 | `page.Description` | string | Content description |
+| `page.Summary` | string | Explicit summary; when absent the first `SummaryLength` words or content before `<!--more-->` is used |
 | `page.Date` | date | Publication date |
 | `page.PublishDate` | date | Publish date (defaults to `Date`) |
 | `page.ExpiryDate` | date | Date after which the page is excluded |
@@ -56,9 +57,17 @@ These are set by Fanstatic at build time, not from front matter.
 | `page.RegularPagesByTitle` | page list | Regular child pages sorted by title |
 | `page.Site` | site | The site object (same as `site`) |
 | `page.Parent` | page | Parent page in the hierarchy |
+| `page.Ancestors` | page list | Parent first, home last, in this page's language and output format |
+| `page.FirstSection` | page | Top-level section containing this page |
+| `page.Sections` | page list | Child sections of this page |
+| `page.Prev` | page | Previous site regular page in date-descending, title-ascending order |
+| `page.Next` | page | Next site regular page in the same order |
+| `page.PrevInSection` | page | Previous regular page in the containing section |
+| `page.NextInSection` | page | Next regular page in the containing section |
 | `page.OutputFormats` | list | Available output formats for this page |
 | `page.Paginator` | pager | Pagination object (on list pages) |
 | `page.WordCount` | int | Number of words in the content |
+| `page.ReadingTime` | int | Minutes to read, rounded up from 213 words per minute |
 
 ## Translation variables
 
@@ -82,6 +91,9 @@ Available on pages in multi-language sites (see [Localization](/docs/content/loc
 | `page.ContentPreRendered` | string | Markdown → HTML only (no Liquid processing) |
 | `page.RawContent` | string | Raw Markdown, before any processing |
 | `page.Plain` | string | Content with all HTML tags stripped |
+| `page.Truncated` | bool | True when the summary is shorter than the full plain content |
+| `page.Fragments` | object | Structured headings: `Headings` (level, text, id) and `Identifiers` |
+| `page.TableOfContents` | string | Nested `<nav id="TableOfContents">` HTML for the configured heading levels |
 
 ## URL and alias variables
 
@@ -132,6 +144,36 @@ newest, latest, or heaviest items should appear first.
 {% endfor %}
 
 {% render 'partials/pagination.html', pager: pager %}
+```
+
+### Breadcrumbs and section navigation
+
+```liquid
+<nav class="breadcrumbs">
+{% for ancestor in page.Ancestors reversed %}
+    <a href="{{ ancestor.RelPermalink }}">{{ ancestor.Title }}</a>
+{% endfor %}
+</nav>
+
+{% if page.Prev %}<a href="{{ page.Prev.RelPermalink }}">Previous</a>{% endif %}
+{% if page.Next %}<a href="{{ page.Next.RelPermalink }}">Next</a>{% endif %}
+```
+
+### Summaries and table of contents
+
+The `SummaryLength` and `TableOfContents` settings in `fanstatic.yaml` control the generated summary and the heading levels included in the table of contents.
+
+```yaml
+SummaryLength: 70
+TableOfContents:
+  StartLevel: 2
+  EndLevel: 3
+```
+
+```liquid
+<p>{{ page.Summary }}</p>
+{% if page.Truncated %}<a href="{{ page.RelPermalink }}">Read more</a>{% endif %}
+{{ page.TableOfContents }}
 ```
 
 ## The Paginator object

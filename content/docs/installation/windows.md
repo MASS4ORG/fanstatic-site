@@ -6,7 +6,7 @@ Params:
 
 ## Download
 
-1. Go to the [releases page](https://github.com/MASS4ORG/fanstatic/-/releases)
+1. Go to the [releases page](https://github.com/MASS4ORG/fanstatic/releases)
 2. Download `fanstatic-win-x64.exe`
 3. Rename it to `fanstatic.exe` and place it somewhere convenient, e.g. `C:\Tools\fanstatic.exe`
 

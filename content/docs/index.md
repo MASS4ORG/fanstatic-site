@@ -8,7 +8,7 @@ Get a Fanstatic site running in under two minutes.
 
 ## 1. Install
 
-Download the binary for your platform from the [releases page](https://github.com/MASS4ORG/fanstatic/-/releases) and add it to your PATH.
+Download the binary for your platform from the [releases page](https://github.com/MASS4ORG/fanstatic/releases) and add it to your PATH.
 
 Verify:
 

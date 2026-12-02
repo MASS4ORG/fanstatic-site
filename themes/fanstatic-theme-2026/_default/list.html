@@ -8,7 +8,8 @@
 {% assign pager = sortedPages | paginate: 10 %}
 
 {% for pageList in pager.PageItems %}
-    {{ pageList.Content }}
+    <p>{{ pageList.Summary }}</p>
+    {% if pageList.Truncated %}<a href="{{ pageList.RelPermalink }}">Read more</a>{% endif %}
 {% endfor %}
 
 <div class="d-flex justify-content-center mt-5">

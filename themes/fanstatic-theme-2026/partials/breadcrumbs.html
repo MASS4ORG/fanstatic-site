@@ -1,0 +1,7 @@
+<nav aria-label="breadcrumb">
+    <ol class="breadcrumb">
+        {% for a in page.Ancestors reversed %}
+        <li class="breadcrumb-item"><a href="{{ a.RelPermalink }}">{{ a.Title }}</a></li>
+        {% endfor %}
+    </ol>
+</nav>

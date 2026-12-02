@@ -1,17 +1,13 @@
-<title>{{ page.Title }} - {{ site.Title }}</title>
-{% if site.Description != nil -%}
-<meta name="description" content="{{ site.Description }}" />
-{% elsif site.Params.Description != nil -%}
-<meta name="description" content="{{ site.Params.Description }}" />
-{%- endif %}
+<title>{% if page.IsHome %}{{ site.Title | escape }} — Static site generator for .NET{% else %}{{ page.Title | escape }} — {{ site.Title | escape }}{% endif %}</title>
+<meta name="description" content="{{ pageDescription | escape }}" />
 
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<link rel="canonical" href="{{ site.BaseURL }}{{ page.Permalink }}" />
+<link rel="canonical" href="{{ page.Permalink }}" />
 <link
     rel="alternate"
     type="application/rss+xml"
-    href="/blog/index.xml"
+    href="{{ site.BaseURL }}blog/index.xml"
     title="Fanstatic Blog"
 />
 
